@@ -1,0 +1,17 @@
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+*.swp
+.env
+.env.*
+!.env.example
+*.log
+node_modules/
+.next/
+out/
+06-progress/personal/
+06-progress/*-filled.md
+.cursor/
